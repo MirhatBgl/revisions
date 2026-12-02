@@ -1,0 +1,7 @@
+{
+  "matieres": [
+    { "id": "eco", "nom": "Économie", "semestre": 1, "couleur": "#2f4fd6", "cours": ["eco-offre-demande"] },
+    { "id": "gestion", "nom": "Contrôle de gestion", "semestre": 1, "couleur": "#0f8a6a", "cours": ["gestion-seuil-rentabilite"] },
+    { "id": "droit", "nom": "Droit", "semestre": 2, "couleur": "#b4532a", "cours": [] }
+  ]
+}

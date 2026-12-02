@@ -1,0 +1,170 @@
+{
+  "id": "gestion-seuil-rentabilite",
+  "titre": "Le seuil de rentabilité",
+  "matiere": "gestion",
+  "fiche": "## L'idée\nLe **seuil de rentabilité (SR)** est le chiffre d'affaires à partir duquel l'entreprise ne perd plus d'argent : son résultat est **nul**. En dessous, elle est en perte ; au-dessus, elle fait du bénéfice.\n\n## Les briques\n| Notion | Définition |\n|---|---|\n| Charges variables (CV) | Varient avec l'activité : achats de matières, sous-traitance, commissions |\n| Charges fixes (CF) | Ne varient pas à court terme : loyer, assurances, salaires fixes, amortissements |\n| Marge sur coût variable (MCV) | CA − CV |\n| Taux de MCV | MCV / CA |\n\n## Les formules\n- **Résultat = MCV − CF**\n- **SR = CF / taux de MCV**\n- **Point mort (en jours) = SR / CA × 360** (ou × 12 pour l'avoir en mois)\n- **Marge de sécurité = CA − SR**\n- **Indice de sécurité = marge de sécurité / CA**\n- **Levier opérationnel = MCV / résultat**\n\n## Exemple\nCA = 500 000 €, CV = 300 000 €, CF = 120 000 €\n- MCV = 200 000 €, donc taux de MCV = 40 %\n- SR = 120 000 / 0,40 = **300 000 €**\n- Point mort = 300 000 / 500 000 × 360 = **216 jours**, soit début août\n- Marge de sécurité = 200 000 €, indice de sécurité = 40 %\n- Résultat = 200 000 − 120 000 = 80 000 €, levier = 200 000 / 80 000 = **2,5**\n\n> Piège : on divise les charges fixes par le **taux** de MCV (un pourcentage), pas par la MCV en euros.",
+  "chapitres": [
+    {
+      "titre": "Charges fixes et charges variables",
+      "contenu": "Pour raisonner sur la rentabilité, on classe les charges selon leur comportement face à l'activité.\n\n- Les **charges variables** évoluent proportionnellement au volume produit ou vendu. Si l'entreprise vend deux fois plus, elle achète environ deux fois plus de matières.\n- Les **charges fixes** restent identiques quel que soit le volume, **dans une structure donnée** et à court terme. Le loyer est le même que l'on vende 10 ou 1 000 produits.\n\n> Une charge fixe n'est pas fixe pour toujours : si l'entreprise loue un deuxième entrepôt, ses charges fixes changent de palier. On parle de charges fixes « par paliers »."
+    },
+    {
+      "titre": "Le compte de résultat différentiel",
+      "contenu": "Le compte de résultat différentiel présente les charges selon leur variabilité :\n\n| Ligne | Montant | % du CA |\n|---|---|---|\n| Chiffre d'affaires | 500 000 | 100 % |\n| − Charges variables | 300 000 | 60 % |\n| = Marge sur coût variable | 200 000 | 40 % |\n| − Charges fixes | 120 000 | |\n| = Résultat | 80 000 | |\n\nLe **taux de MCV** (40 % ici) indique ce que rapporte chaque euro de CA pour couvrir les charges fixes : sur 1 € vendu, 0,40 € sert à payer les CF puis à faire du bénéfice."
+    },
+    {
+      "titre": "Calcul du seuil et du point mort",
+      "contenu": "Au seuil, le résultat est nul : MCV = CF. Comme MCV = taux de MCV × CA, on obtient :\n\n**SR = CF / taux de MCV**\n\nLe **point mort** est la date à laquelle le SR est atteint, en supposant une activité régulière sur l'année :\n\n**Point mort = SR / CA × 360 jours** (année commerciale de 12 mois de 30 jours)\n\nExemple : point mort de 216 jours = 7 mois et 6 jours, soit le 6 août environ.\n\n> Si l'activité est saisonnière, on ne peut pas utiliser la formule : on cumule le CA mois par mois jusqu'à atteindre le SR."
+    },
+    {
+      "titre": "Marge de sécurité et levier opérationnel",
+      "contenu": "- La **marge de sécurité** (CA − SR) est la baisse de CA que l'entreprise peut supporter avant de passer en perte.\n- L'**indice de sécurité** (marge de sécurité / CA) l'exprime en pourcentage : avec 40 %, le CA peut baisser de 40 % avant d'atteindre le seuil.\n- Le **levier opérationnel** (MCV / résultat) mesure la sensibilité du résultat au CA. Avec un levier de 2,5, une hausse de 10 % du CA entraîne une hausse de 25 % du résultat (et une baisse de 10 % fait chuter le résultat de 25 %).\n\n> Plus une entreprise a de charges fixes, plus son levier est fort : elle gagne beaucoup quand l'activité monte, mais elle est plus exposée quand elle baisse."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Le seuil de rentabilité est le chiffre d'affaires pour lequel…",
+      "choix": [
+        "la MCV est nulle",
+        "le résultat est nul",
+        "les charges variables sont couvertes",
+        "le bénéfice est maximal"
+      ],
+      "bonne": 1,
+      "explication": "Au seuil, la MCV couvre exactement les charges fixes : le résultat vaut 0."
+    },
+    {
+      "q": "Quelle est la formule du seuil de rentabilité ?",
+      "choix": [
+        "CF / MCV",
+        "MCV / CF",
+        "CA − CF",
+        "CF / taux de MCV"
+      ],
+      "bonne": 3,
+      "explication": "On divise les charges fixes par le taux de MCV (MCV / CA)."
+    },
+    {
+      "q": "Laquelle de ces charges est généralement variable ?",
+      "choix": [
+        "Le loyer des locaux",
+        "L'assurance des locaux",
+        "Les achats de matières premières",
+        "L'amortissement des machines"
+      ],
+      "bonne": 2,
+      "explication": "Les achats de matières augmentent avec la production ; les autres restent stables à court terme."
+    },
+    {
+      "q": "CA = 200 000 €, charges variables = 120 000 €. Quel est le taux de MCV ?",
+      "choix": [
+        "40 %",
+        "60 %",
+        "80 000 €",
+        "1,67"
+      ],
+      "bonne": 0,
+      "explication": "MCV = 80 000 €, taux = 80 000 / 200 000 = 40 %."
+    },
+    {
+      "q": "Charges fixes = 60 000 €, taux de MCV = 30 %. Le seuil de rentabilité vaut :",
+      "choix": [
+        "18 000 €",
+        "200 000 €",
+        "85 714 €",
+        "180 000 €"
+      ],
+      "bonne": 1,
+      "explication": "SR = 60 000 / 0,30 = 200 000 €."
+    },
+    {
+      "q": "SR = 270 000 €, CA annuel régulier = 360 000 €. Le point mort est atteint au bout de :",
+      "choix": [
+        "90 jours",
+        "75 jours",
+        "270 jours",
+        "1,33 jour"
+      ],
+      "bonne": 2,
+      "explication": "270 000 / 360 000 × 360 = 270 jours, soit fin septembre."
+    },
+    {
+      "q": "La marge de sécurité est égale à :",
+      "choix": [
+        "SR − CF",
+        "MCV − CF",
+        "CA / SR",
+        "CA − SR"
+      ],
+      "bonne": 3,
+      "explication": "C'est la baisse de CA possible avant d'atteindre le seuil."
+    },
+    {
+      "q": "Le levier opérationnel vaut 3. Si le CA augmente de 10 %, le résultat :",
+      "choix": [
+        "augmente de 30 %",
+        "augmente de 3 %",
+        "augmente de 10 %",
+        "augmente de 13 %"
+      ],
+      "bonne": 0,
+      "explication": "Variation du résultat = levier × variation du CA = 3 × 10 % = 30 %."
+    },
+    {
+      "q": "Les charges fixes augmentent, le taux de MCV ne change pas. Le seuil de rentabilité…",
+      "choix": [
+        "diminue",
+        "ne change pas",
+        "augmente",
+        "devient nul"
+      ],
+      "bonne": 2,
+      "explication": "SR = CF / taux de MCV : si le numérateur augmente, le SR augmente."
+    },
+    {
+      "q": "Dans le compte de résultat différentiel, le résultat est égal à :",
+      "choix": [
+        "CA − MCV",
+        "MCV − CF",
+        "CF − CV",
+        "MCV + CF"
+      ],
+      "bonne": 1,
+      "explication": "On retire les charges fixes de la marge sur coût variable."
+    }
+  ],
+  "cartes": [
+    {
+      "recto": "Seuil de rentabilité",
+      "verso": "CA pour lequel le résultat est nul. SR = CF / taux de MCV"
+    },
+    {
+      "recto": "Marge sur coût variable",
+      "verso": "CA − charges variables"
+    },
+    {
+      "recto": "Taux de MCV",
+      "verso": "MCV / CA"
+    },
+    {
+      "recto": "Point mort",
+      "verso": "Date à laquelle le SR est atteint : SR / CA × 360 jours"
+    },
+    {
+      "recto": "Marge de sécurité",
+      "verso": "CA − SR : baisse de CA possible avant la perte"
+    },
+    {
+      "recto": "Indice de sécurité",
+      "verso": "Marge de sécurité / CA"
+    },
+    {
+      "recto": "Levier opérationnel",
+      "verso": "MCV / résultat : sensibilité du résultat à une variation du CA"
+    },
+    {
+      "recto": "Charge fixe",
+      "verso": "Charge qui ne varie pas avec l'activité à court terme (loyer, assurance, amortissements)"
+    }
+  ]
+}

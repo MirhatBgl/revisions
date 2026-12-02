@@ -1,0 +1,170 @@
+{
+  "id": "eco-offre-demande",
+  "titre": "L'offre, la demande et le prix d'équilibre",
+  "matiere": "eco",
+  "fiche": "## La demande\nLa **demande** est la quantité d'un bien que les acheteurs veulent acheter à chaque prix. **Loi de la demande** : quand le prix monte, la quantité demandée baisse. La courbe de demande est **décroissante**.\n\n## L'offre\nL'**offre** est la quantité que les vendeurs veulent vendre à chaque prix. Quand le prix monte, produire devient plus intéressant : la courbe d'offre est **croissante**.\n\n## L'équilibre\nLe **prix d'équilibre** est le prix pour lequel quantité offerte = quantité demandée.\n- Prix au-dessus de l'équilibre : **excédent** (trop d'offre), le prix a tendance à baisser.\n- Prix en dessous : **pénurie** (trop de demande), le prix a tendance à monter.\n\n## Mouvement ou déplacement ?\n| Ce qui change | Effet sur la courbe |\n|---|---|\n| Le prix du bien lui-même | Mouvement **le long** de la courbe |\n| Un autre facteur : revenu, goûts, prix d'un bien lié, coûts de production, nombre de vendeurs | **Déplacement** de toute la courbe |\n\n## Élasticité-prix de la demande\n**e = variation en % de la quantité demandée / variation en % du prix** (en général négative)\n- |e| > 1 : demande **élastique** (les acheteurs réagissent beaucoup)\n- |e| < 1 : demande **inélastique** (biens de première nécessité, carburant à court terme)\n\nExemple : le prix monte de 10 %, la quantité baisse de 20 %, donc e = −2 : la demande est élastique.\n\n## Quand l'État fixe le prix\n- **Prix plafond** sous l'équilibre (ex. encadrement des loyers) : risque de pénurie.\n- **Prix plancher** au-dessus de l'équilibre (ex. salaire minimum) : risque d'excédent.\n\n> Piège : une hausse de la demande déplace la courbe vers la **droite**. Le prix et la quantité d'équilibre augmentent tous les deux.",
+  "chapitres": [
+    {
+      "titre": "La demande et l'offre",
+      "contenu": "La demande d'un bien dépend de son prix, mais aussi :\n- du **revenu** des ménages (on achète plus de la plupart des biens quand on gagne plus) ;\n- des **goûts** et de la mode ;\n- du prix des **biens liés** : un bien **substituable** (le thé pour le café) ou **complémentaire** (l'imprimante et l'encre).\n\nL'offre dépend du prix, mais aussi des **coûts de production**, de la **technologie** et du **nombre de producteurs** sur le marché."
+    },
+    {
+      "titre": "L'équilibre et son ajustement",
+      "contenu": "Sur un marché concurrentiel, le prix s'ajuste jusqu'à l'équilibre :\n\n| Situation | Conséquence | Ajustement |\n|---|---|---|\n| Prix trop haut | Excédent d'offre | Les vendeurs baissent leurs prix |\n| Prix trop bas | Excès de demande (pénurie) | Les prix montent |\n\nQuand un facteur autre que le prix change, la courbe se déplace et un **nouvel équilibre** apparaît. Exemple : une mauvaise récolte de café réduit l'offre (déplacement vers la gauche) : le prix du café monte et la quantité échangée baisse."
+    },
+    {
+      "titre": "L'élasticité-prix",
+      "contenu": "L'élasticité mesure la **sensibilité** de la quantité demandée à une variation de prix.\n\n- Une demande **élastique** (|e| > 1) concerne souvent des biens qui ont beaucoup de substituts.\n- Une demande **inélastique** (|e| < 1) concerne des biens nécessaires ou sans substitut proche.\n\nConséquence pour l'entreprise : si la demande est **inélastique**, augmenter le prix fait **augmenter** le chiffre d'affaires (la quantité baisse moins que le prix ne monte). Si elle est **élastique**, une hausse de prix fait baisser le chiffre d'affaires."
+    },
+    {
+      "titre": "Les interventions de l'État",
+      "contenu": "L'État peut fixer un prix différent du prix d'équilibre :\n\n- Un **prix plafond**, inférieur à l'équilibre, protège les acheteurs mais crée une pénurie (la demande dépasse l'offre).\n- Un **prix plancher**, supérieur à l'équilibre, protège les vendeurs mais crée un excédent. Sur le marché du travail, un salaire minimum au-dessus de l'équilibre peut, selon ce modèle, créer du chômage.\n\n> Ce modèle est simplifié : il suppose une concurrence parfaite. Dans la réalité, les effets dépendent du marché étudié."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Selon la loi de la demande, quand le prix d'un bien augmente, la quantité demandée…",
+      "choix": [
+        "augmente",
+        "diminue",
+        "ne change pas",
+        "devient nulle"
+      ],
+      "bonne": 1,
+      "explication": "La courbe de demande est décroissante."
+    },
+    {
+      "q": "Le prix d'équilibre est le prix pour lequel :",
+      "choix": [
+        "l'offre est maximale",
+        "les producteurs font le plus de profit",
+        "quantité offerte = quantité demandée",
+        "la demande est nulle"
+      ],
+      "bonne": 2,
+      "explication": "C'est le point où les courbes d'offre et de demande se croisent."
+    },
+    {
+      "q": "Si le prix est fixé au-dessus du prix d'équilibre, on observe :",
+      "choix": [
+        "un excédent d'offre",
+        "une pénurie",
+        "un équilibre",
+        "une hausse de la demande"
+      ],
+      "bonne": 0,
+      "explication": "À ce prix, les vendeurs veulent vendre plus que ce que les acheteurs veulent acheter."
+    },
+    {
+      "q": "Le revenu des ménages augmente (bien normal). La courbe de demande :",
+      "choix": [
+        "ne bouge pas",
+        "se déplace vers la gauche",
+        "devient croissante",
+        "se déplace vers la droite"
+      ],
+      "bonne": 3,
+      "explication": "Un facteur autre que le prix change : toute la courbe se déplace, ici vers la droite."
+    },
+    {
+      "q": "Le prix du bien lui-même baisse. Cela provoque :",
+      "choix": [
+        "un mouvement le long de la courbe de demande",
+        "un déplacement de la courbe de demande",
+        "un déplacement de la courbe d'offre",
+        "aucun effet"
+      ],
+      "bonne": 0,
+      "explication": "Le prix du bien fait bouger le long de la courbe, il ne la déplace pas."
+    },
+    {
+      "q": "Le prix monte de 10 % et la quantité demandée baisse de 5 %. L'élasticité-prix vaut :",
+      "choix": [
+        "−2",
+        "−0,5",
+        "0,5",
+        "−5"
+      ],
+      "bonne": 1,
+      "explication": "e = −5 % / 10 % = −0,5 : la demande est inélastique."
+    },
+    {
+      "q": "La demande d'un bien est inélastique. Si l'entreprise augmente son prix, son chiffre d'affaires…",
+      "choix": [
+        "baisse",
+        "ne change pas",
+        "augmente",
+        "devient nul"
+      ],
+      "bonne": 2,
+      "explication": "La quantité baisse proportionnellement moins que le prix ne monte."
+    },
+    {
+      "q": "Le prix du café augmente fortement. Que se passe-t-il pour la demande de thé (bien substituable) ?",
+      "choix": [
+        "Elle se déplace vers la gauche",
+        "Elle ne change pas",
+        "Elle devient inélastique",
+        "Elle se déplace vers la droite"
+      ],
+      "bonne": 3,
+      "explication": "Des consommateurs remplacent le café par le thé : la demande de thé augmente."
+    },
+    {
+      "q": "Un prix plafond fixé sous le prix d'équilibre entraîne :",
+      "choix": [
+        "une pénurie",
+        "un excédent",
+        "une hausse de l'offre",
+        "aucun effet"
+      ],
+      "bonne": 0,
+      "explication": "À ce prix bas, la demande dépasse l'offre."
+    },
+    {
+      "q": "Une hausse des coûts de production déplace :",
+      "choix": [
+        "la demande vers la droite",
+        "l'offre vers la droite",
+        "l'offre vers la gauche",
+        "la demande vers la gauche"
+      ],
+      "bonne": 2,
+      "explication": "Produire coûte plus cher : à chaque prix, les producteurs offrent moins."
+    }
+  ],
+  "cartes": [
+    {
+      "recto": "Loi de la demande",
+      "verso": "Quand le prix monte, la quantité demandée baisse (courbe décroissante)"
+    },
+    {
+      "recto": "Prix d'équilibre",
+      "verso": "Prix pour lequel quantité offerte = quantité demandée"
+    },
+    {
+      "recto": "Excédent",
+      "verso": "Prix au-dessus de l'équilibre : l'offre dépasse la demande"
+    },
+    {
+      "recto": "Pénurie",
+      "verso": "Prix en dessous de l'équilibre : la demande dépasse l'offre"
+    },
+    {
+      "recto": "Mouvement le long de la courbe",
+      "verso": "Causé par une variation du prix du bien lui-même"
+    },
+    {
+      "recto": "Déplacement de la courbe",
+      "verso": "Causé par un autre facteur : revenu, goûts, prix d'un bien lié, coûts…"
+    },
+    {
+      "recto": "Élasticité-prix de la demande",
+      "verso": "Variation % de la quantité demandée / variation % du prix"
+    },
+    {
+      "recto": "Prix plafond",
+      "verso": "Prix maximum fixé sous l'équilibre : risque de pénurie"
+    }
+  ]
+}
