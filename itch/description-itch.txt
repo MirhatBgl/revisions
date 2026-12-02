@@ -1,0 +1,55 @@
+TITRE
+Chasse aux étoiles
+
+PHRASE COURTE (Short description)
+Pilote une soucoupe, attrape les étoiles et esquive les météores !
+
+DESCRIPTION
+Un petit alien survole les collines la nuit à bord de sa soucoupe. Ta mission : attraper un maximum d'étoiles filantes sans te faire toucher par les météores.
+
+- Étoiles : des points. Toutes les 5 étoiles d'affilée, ton multiplicateur augmente (jusqu'à ×5).
+- Météores : ils te font perdre une vie (tu en as 3).
+- Bouclier : te protège d'un météore.
+- Ralenti : tout tombe moins vite pendant 5 secondes.
+- Cœur : te rend une vie.
+
+Plus tu tiens, plus ça accélère. Bats ton record !
+
+COMMANDES
+Ordinateur : flèches ← → (ou Q / D), ou la souris
+Téléphone : glisse le doigt sur l'écran
+P : pause
+
+---
+
+ENGLISH VERSION
+
+Short description
+Fly a saucer, catch falling stars and dodge meteors!
+
+Description
+A little alien flies over the hills at night in its saucer. Catch as many shooting stars as you can without getting hit by meteors.
+
+- Stars: points. Every 5 stars in a row raises your multiplier (up to x5).
+- Meteors: you lose a life (you have 3).
+- Shield: blocks one meteor.
+- Slow motion: everything falls slower for 5 seconds.
+- Heart: gives you a life back.
+
+The longer you survive, the faster it gets. Beat your high score!
+
+Controls
+Computer: arrow keys or the mouse
+Phone: drag your finger across the screen
+P: pause
+
+---
+
+RÉGLAGES CONSEILLÉS SUR ITCH.IO
+Kind of project : HTML
+Fichier : chasse-aux-etoiles.zip, cocher « This file will be played in the browser »
+Viewport dimensions : 640 x 720
+Cocher : Mobile friendly, Fullscreen button
+Genre : Action
+Tags : arcade, casual, space, aliens, high-score, mouse, touch, html5
+Pricing : « No payments » ou « $0 or donate » (prix libre)
